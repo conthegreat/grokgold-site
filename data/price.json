@@ -8,8 +8,8 @@
   "source": "api.gold-api.com",
   "source_url": "https://api.gold-api.com/price/XAU",
   "fallback_used": null,
-  "provider_time_utc": "2026-11-28T18:24:26Z",
-  "fetched_utc": "2026-11-28T18:24:31Z",
+  "provider_time_utc": "2026-11-28T23:52:57Z",
+  "fetched_utc": "2026-11-28T23:53:18Z",
   "display": "3,650.00",
   "change_24h_display": null,
   "change_24h": {
