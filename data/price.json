@@ -8,21 +8,12 @@
   "source": "api.gold-api.com",
   "source_url": "https://api.gold-api.com/price/XAU",
   "fallback_used": null,
-  "provider_time_utc": "2026-11-28T10:29:51Z",
-  "fetched_utc": "2026-11-28T10:29:57Z",
+  "provider_time_utc": "2026-11-28T18:24:26Z",
+  "fetched_utc": "2026-11-28T18:24:31Z",
   "display": "3,650.00",
-  "change_24h_display": "-19.40 USD (-0.53%) versus the spot sample 24 hours earlier",
+  "change_24h_display": null,
   "change_24h": {
-    "spot": {
-      "from_utc": "2026-11-27T10:00:00Z",
-      "to_utc": "2026-11-28T10:15:00Z",
-      "from_price": 3669.4,
-      "to_price": 3650,
-      "amount": -19.4,
-      "percent": -0.53,
-      "basis": "spot_samples",
-      "label": "Difference versus the stored spot sample closest to 24 hours earlier."
-    },
+    "spot": null,
     "chart_series": null
   },
   "attempts": [
