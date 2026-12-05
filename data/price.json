@@ -8,19 +8,28 @@
   "source": "api.gold-api.com",
   "source_url": "https://api.gold-api.com/price/XAU",
   "fallback_used": null,
-  "provider_time_utc": "2026-12-05T02:01:15Z",
-  "fetched_utc": "2026-12-05T02:01:20Z",
+  "provider_time_utc": "2026-12-05T10:43:46Z",
+  "fetched_utc": "2026-12-05T10:44:11Z",
   "display": "3,795.15",
-  "change_24h_display": "+61.30 USD (+1.63%) in COMEX front-month futures (GC=F), not in the spot print",
+  "change_24h_display": "+150.30 USD (+4.12%) versus the spot sample 24 hours earlier",
   "change_24h": {
-    "spot": null,
+    "spot": {
+      "from_utc": "2026-12-04T10:30:00Z",
+      "to_utc": "2026-12-05T10:30:00Z",
+      "from_price": 3644.85,
+      "to_price": 3795.15,
+      "amount": 150.3,
+      "percent": 4.12,
+      "basis": "spot_samples",
+      "label": "Difference versus the stored spot sample closest to 24 hours earlier."
+    },
     "chart_series": {
       "from_utc": "2026-12-03T21:45:00Z",
-      "to_utc": "2026-12-04T21:59:58Z",
+      "to_utc": "2026-12-04T21:45:00Z",
       "from_price": 3758.8,
-      "to_price": 3820.1,
-      "amount": 61.3,
-      "percent": 1.63,
+      "to_price": 3783.3,
+      "amount": 24.5,
+      "percent": 0.65,
       "instrument": "GC=F",
       "label": "COMEX gold futures, front month (GC=F). Not the spot price. Used for the 15-minute chart because no keyless spot-history endpoint responded.",
       "basis": "comex_futures_gc_f"
@@ -40,7 +49,7 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "points": 476
+      "points": 475
     }
   ],
   "error": null

@@ -1,16 +1,11 @@
 {
-  "updated_utc": "2026-12-05T02:01:20Z",
+  "updated_utc": "2026-12-05T10:44:11Z",
   "interval_minutes": 15,
   "retention_days": 7,
   "spot": {
     "symbol": "XAUUSD",
     "unit": "USD per troy ounce",
     "points": [
-      {
-        "t": "2026-11-28T10:15:00Z",
-        "price": 3650,
-        "source": "api.gold-api.com"
-      },
       {
         "t": "2026-11-28T18:15:00Z",
         "price": 3650,
@@ -78,6 +73,11 @@
       },
       {
         "t": "2026-12-05T02:00:00Z",
+        "price": 3795.15,
+        "source": "api.gold-api.com"
+      },
+      {
+        "t": "2026-12-05T10:30:00Z",
         "price": 3795.15,
         "source": "api.gold-api.com"
       }
@@ -1928,11 +1928,7 @@
       },
       {
         "t": "2026-12-04T21:45:00Z",
-        "price": 3820.1
-      },
-      {
-        "t": "2026-12-04T21:59:58Z",
-        "price": 3820.1
+        "price": 3783.3
       }
     ]
   }
