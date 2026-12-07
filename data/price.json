@@ -2,15 +2,15 @@
   "ok": true,
   "symbol": "XAUUSD",
   "instrument_label": "Gold spot price, US dollars per troy ounce",
-  "price": 3801.57,
+  "price": 3769.55,
   "currency": "USD",
   "unit": "troy ounce",
   "source": "api.gold-api.com",
   "source_url": "https://api.gold-api.com/price/XAU",
   "fallback_used": null,
-  "provider_time_utc": "2026-12-06T23:36:49Z",
-  "fetched_utc": "2026-12-06T23:37:02Z",
-  "display": "3,801.57",
+  "provider_time_utc": "2026-12-07T04:39:49Z",
+  "fetched_utc": "2026-12-07T04:39:54Z",
+  "display": "3,769.55",
   "change_24h_display": null,
   "change_24h": {
     "spot": null,
@@ -30,7 +30,7 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "points": 463
+      "points": 483
     }
   ],
   "error": null
