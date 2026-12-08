@@ -2,11 +2,11 @@
   "ok": true,
   "source": "Forex Factory weekly JSON",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-  "fetched_utc": "2026-12-08T05:19:50Z",
+  "fetched_utc": "2026-12-08T17:01:57Z",
   "feed_includes_actual": false,
   "actuals_note": "This fetch did not include an actual field. Post-release alerts wait until a non-empty actual is present. Forecast and previous are the calendar vendor's published figures, not Gold Radar estimates.",
   "filter": "USD high-impact and USD medium-impact events, plus any event whose title mentions gold, XAU, bullion or precious metals.",
-  "week_london_start": "2026-12-09",
+  "week_london_start": "2026-12-08",
   "week_london_end": "2026-12-11",
   "attempts": [
     {
@@ -15,11 +15,28 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "raw_events": 104,
-      "kept_events": 9
+      "raw_events": 105,
+      "kept_events": 10
     }
   ],
   "events": [
+    {
+      "title": "Treasury Sec Bessent Speaks",
+      "country": "USD",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "time_utc": "2026-12-08T14:30:00Z",
+      "time_london": "2026-12-08T14:30:00+00:00",
+      "london_date": "2026-12-08",
+      "london_time": "14:30",
+      "london_offset": "+00:00",
+      "id": "USD|Treasury Sec Bessent Speaks|2026-12-08T14:30:00Z",
+      "gold_title": false,
+      "included_because": "USD high or medium impact",
+      "why_gold_watchers_follow": "Remarks from US officials are followed because they can change how the market discusses the path of interest rates and the dollar. Nothing here is a view on what gold will do next."
+    },
     {
       "title": "Federal Funds Rate",
       "country": "USD",
