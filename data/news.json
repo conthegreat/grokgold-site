@@ -1,5 +1,5 @@
 {
-  "ok": true,
+  "ok": false,
   "fetched_utc": "2026-12-10T22:23:55Z",
   "tone_label": "Headline tone",
   "tone_disclaimer": "Keyword reading of the headline only. Not a forecast, not a rating, and not a view from Gold Radar.",
@@ -568,5 +568,8 @@
       }
     }
   ],
-  "error": null
+  "error": null,
+  "stale": true,
+  "last_attempt_utc": "2026-12-11T11:42:47Z",
+  "last_error": "No gold headlines were collected."
 }
