@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T21:19:57Z",
+  "updated_utc": "2026-12-19T00:50:05Z",
   "interval_minutes": 15,
   "retention_days": 7,
   "spot": {
@@ -95,6 +95,11 @@
         "t": "2026-12-18T21:15:00Z",
         "price": 3652.26,
         "source": "api.gold-api.com"
+      },
+      {
+        "t": "2026-12-19T00:45:00Z",
+        "price": 3657.75,
+        "source": "api.gold-api.com"
       }
     ]
   },
@@ -105,14 +110,6 @@
     "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=15m&range=7d",
     "instrument_type": "FUTURE",
     "points": [
-      {
-        "t": "2026-12-11T21:30:00Z",
-        "price": 3751.8
-      },
-      {
-        "t": "2026-12-11T21:45:00Z",
-        "price": 3743.7
-      },
       {
         "t": "2026-12-13T23:00:00Z",
         "price": 3752.5
@@ -1939,11 +1936,23 @@
       },
       {
         "t": "2026-12-18T21:00:00Z",
-        "price": 3670.5
+        "price": 3671.2
       },
       {
-        "t": "2026-12-18T21:09:55Z",
-        "price": 3670.6
+        "t": "2026-12-18T21:15:00Z",
+        "price": 3669.7
+      },
+      {
+        "t": "2026-12-18T21:30:00Z",
+        "price": 3673.2
+      },
+      {
+        "t": "2026-12-18T21:45:00Z",
+        "price": 3675.1
+      },
+      {
+        "t": "2026-12-18T21:59:56Z",
+        "price": 3675.1
       }
     ]
   }
