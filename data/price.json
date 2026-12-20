@@ -8,12 +8,21 @@
   "source": "api.gold-api.com",
   "source_url": "https://api.gold-api.com/price/XAU",
   "fallback_used": null,
-  "provider_time_utc": "2026-12-19T22:55:30Z",
-  "fetched_utc": "2026-12-19T22:55:49Z",
+  "provider_time_utc": "2026-12-20T01:44:30Z",
+  "fetched_utc": "2026-12-20T01:44:35Z",
   "display": "3,657.75",
-  "change_24h_display": "-36.30 USD (-0.98%) in COMEX front-month futures (GC=F), not in the spot print",
+  "change_24h_display": "0.00 USD (0.00%) versus the spot sample 24 hours earlier",
   "change_24h": {
-    "spot": null,
+    "spot": {
+      "from_utc": "2026-12-19T00:45:00Z",
+      "to_utc": "2026-12-20T01:30:00Z",
+      "from_price": 3657.75,
+      "to_price": 3657.75,
+      "amount": 0,
+      "percent": 0,
+      "basis": "spot_samples",
+      "label": "Difference versus the stored spot sample closest to 24 hours earlier."
+    },
     "chart_series": {
       "from_utc": "2026-12-17T21:45:00Z",
       "to_utc": "2026-12-18T21:45:00Z",
