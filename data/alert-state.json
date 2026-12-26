@@ -7,8 +7,12 @@
     "digest:2026-12-20": {
       "at": "2026-12-20T07:09:31Z",
       "message_id": 4
+    },
+    "digest:2026-12-26": {
+      "at": "2026-12-26T08:21:02Z",
+      "message_id": 5
     }
   },
   "note": "Keys are written only after Telegram accepts a message. Dry-runs are not recorded.",
-  "updated_utc": "2026-12-20T07:09:31Z"
+  "updated_utc": "2026-12-26T08:21:02Z"
 }
