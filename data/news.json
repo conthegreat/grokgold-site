@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "fetched_utc": "2026-12-26T19:25:53Z",
+  "fetched_utc": "2026-12-26T22:57:13Z",
   "tone_label": "Headline tone",
   "tone_disclaimer": "Keyword reading of the headline only. Not a forecast, not a rating, and not a view from Gold Radar.",
   "overall": {
     "label": "neutral",
-    "bullish": 3,
-    "bearish": 7,
-    "neutral": 20,
-    "net_score": -0.133,
+    "bullish": 4,
+    "bearish": 9,
+    "neutral": 17,
+    "net_score": -0.167,
     "method": "Distinct bullish keywords minus distinct bearish keywords in each headline. This is headline tone, not a forecast."
   },
   "feeds": [
@@ -18,7 +18,7 @@
       "url": "https://news.google.com/rss/search?q=gold+price+OR+XAUUSD&hl=en-GB&gl=GB&ceid=GB:en",
       "status": 200,
       "ok": true,
-      "items": 78,
+      "items": 77,
       "error": null,
       "parsed": 100
     },
@@ -62,6 +62,72 @@
   ],
   "items": [
     {
+      "id": "e21d4b1a",
+      "title": "Gold prices higher",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1paGM5S25NLXlYY01FTjRzNGZRTlQtRkppRl9LeFdKb2hkUlJ1X0lWN1lTNU5CaExiSE5QeTdHd1laNEs0MVR0dEhPekVUeHNPTWJ4SGJvR2YwTDNrb19jT1F1VHRfMFhXQ3fSAVZBVV95cUxOTHlsY2k1Y3JxRU4xVFdXSkJYbnltVWtoUVRiTE9mZGJkR0pET2RXLThDblRBMkN2eVZwZndtM3BkYzRHbFlVQXZkV09QMU41eVVaOHc5UQ?oc=5",
+      "source": "Business Recorder",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-26T21:08:36Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
+      }
+    },
+    {
+      "id": "a57e8005",
+      "title": "Gold Rate Today in Kokrajhar, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53S21FWVJzeGhHVlI0T3Q5cm1CM3FfZDVwaHNUb1A1emdCcmxtTHJ1N056aHNYY3FkRjZsTmJDODZfU1pobDNISTBvZ1g3TmNnVkktU3RESkUycHBleHR0aGkxVEllUUt3d016OVM1RXhTTEk?oc=5",
+      "source": "Kotak Neo",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-26T20:43:21Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
+      }
+    },
+    {
+      "id": "18f6e390",
+      "title": "Gold Rate Today in Cooch Behar, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51SVNyaHNzbl8tbW1LTUQzRkVWMGFZOW1Yb0xnZFZWbFVVZDN5ZS1FdEEtMVdZSldyVXM2V1FXZVNLX1ptT1JwTXVrVks0cmhabWVtVFdudTAydXd5Y1otdnByVXhwY0gwM3VpS0J1SDU1XzBDWXc?oc=5",
+      "source": "Kotak Neo",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-26T19:44:47Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
+      }
+    },
+    {
+      "id": "f26362be",
+      "title": "Gold to bounce back in 2027 after record selloff: FT survey",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjY3LTVJTml3S3BrcmhEM0N2T1B2QUFvYmlTdTBoUkpUb0lnM3UxaGdWeU0zdTl5R3FianNCbGNNZy1YVV8yNGFjQjNfeUdlT0RvbG1Xek0zdDFyTG5UTW1Wa19KaUJMd1lBc3hydTd0RS1sNVhMMGZLem81MzE4a3BuMzFvMUZlM2V4NGdSQQ?oc=5",
+      "source": "Seeking Alpha",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-26T19:25:10Z",
+      "summary": "",
+      "tone": "bearish",
+      "tone_score": -1,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": [
+          "selloff"
+        ]
+      }
+    },
+    {
       "id": "b3f40131",
       "title": "Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlJMS21pQjdaMmI0YnpzZVlCMUIwR2VEQXg5YWpYcDV0ZDhQSUlWTVlORzlOMFlmTWZiTi1pbnQ3cTJ1a1BnbG1iNkU5QktfN0owWWF3aXdtUXBaeVVfeV9lYlFOYk0xUDhOQmdFdVA1a05PUkR0elFXdUJQd0FBSkYxVFBFeHFaRTIzVjNzRjZEa2x3ZzBvTUVrUGZNcURFY2hhUlhDZTRkYkVJV243NXNETjBWYUkwRnU5cmhUTUlUS2s?oc=5",
@@ -69,6 +135,22 @@
       "feed_id": "google-news-gold",
       "feed_name": "Google News (gold)",
       "published_utc": "2026-12-26T19:02:00Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
+      }
+    },
+    {
+      "id": "5cf38e02",
+      "title": "Gold Rate Today in Uttar Pradesh, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ueVZORjlmZURtQnpVb1V0Z1hVQ1EteTlDN3U4aS01bmVkYTc0eE5kNi00cHJKWEVtMFlQU2U1MnpiNzhjblJGQ0UwVU9hZUhvdmZrQ3ZRa0pSekdmVjVzY3N4ZzNuYWI1QUx3VEI3TU4zb0R1UzgycQ?oc=5",
+      "source": "Kotak Neo",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-26T18:32:32Z",
       "summary": "",
       "tone": "neutral",
       "tone_score": 0,
@@ -94,13 +176,13 @@
       }
     },
     {
-      "id": "484c7137",
+      "id": "2b005c1c",
       "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2syNHFzTjdLN0Z1SE0zOFhvUVBPQVdqVDRZX09zZFI1c1VVZEtmblVtZ0tERjFtSHVUUER3T2swU043dDQzWExtam5MVFRMY2hCcjBKZFNlUjViRlpmU3RkUGFBY3RxcW9tSkplakNnX3ZXMXZzUVQ1b3JwLXQzNTFuWjBKU1RfSVp5YTAtTHZaZGVZaTRUZm5mUUVsbnhfOGl1dWxjX3BIZU0?oc=5",
-      "source": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU0hKVlNFSmZPV2Z1SlVfU2VVU3Zmb0xHeWh1eEdVR3lUeXVydDRyR25YZkNXUHd0OG5Ebi1kbmVRNktyTmFmX1kzQTNkbV9MNEl1Q0dDR0ZrZm1CeWFGbFFNOUxJTHRCekJHeVdRb2VpaVd1VGxKMnByTGlPSm1LVEtjX1pPdG85QkFWdEdwajNCQm1sTGxzT0JZckdic0QtTTRKTlBXRjRoX1RXTDFsc3lJSmFmbnV2?oc=5",
+      "source": "CryptoRank",
       "feed_id": "google-news-gold",
       "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-26T16:54:05Z",
+      "published_utc": "2026-12-26T17:21:28Z",
       "summary": "",
       "tone": "bearish",
       "tone_score": -1,
@@ -112,34 +194,20 @@
       }
     },
     {
-      "id": "1bf7e684",
-      "title": "Gold Rate Today in Bangalore, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
-      "source": "Kotak Neo",
+      "id": "3e07e296",
+      "title": "Indonesia's Antam Gold Price Rises to IDR 2.479 Million per Gram, UBS and Galeri24 Also Strengthen",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Zc1RwSVFQM0puZ2gtSTJyck5IWlBNZmdQeG8wVTFfZjhfTEc3RXppelFhaDl2U2pFQ19uTWI0TW1yMnFKRTZkQ2N2S0dlUUJaMUVuOGFkTVFFeS1qWmxBYmo2ZGN1ajA3czRtMWxkTXRrNk82blE?oc=5",
+      "source": "BigGo Finance",
       "feed_id": "google-news-gold",
       "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-26T16:18:19Z",
+      "published_utc": "2026-12-26T15:55:00Z",
       "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
+      "tone": "bullish",
+      "tone_score": 1,
       "tone_hits": {
-        "bullish": [],
-        "bearish": []
-      }
-    },
-    {
-      "id": "5cf38e02",
-      "title": "Gold Rate Today in Uttar Pradesh, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ueVZORjlmZURtQnpVb1V0Z1hVQ1EteTlDN3U4aS01bmVkYTc0eE5kNi00cHJKWEVtMFlQU2U1MnpiNzhjblJGQ0UwVU9hZUhvdmZrQ3ZRa0pSekdmVjVzY3N4ZzNuYWI1QUx3VEI3TU4zb0R1UzgycQ?oc=5",
-      "source": "Kotak Neo",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-26T15:30:16Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
+        "bullish": [
+          "rises"
+        ],
         "bearish": []
       }
     },
@@ -227,22 +295,6 @@
         "bearish": [
           "falls"
         ]
-      }
-    },
-    {
-      "id": "8528b7cd",
-      "title": "Gold price up 1,575 taka per bhori in Bangladesh",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DdjZGeTd5Tk9nU1luNFZHQm9keEU4MXJiZUs1Qk9XOFRVMmpHbWlyb2YzbTBzMjI3clVpVmlIM0t6Znl0ejV1MWNRY0tiWlNaYWhxNl92NDBNMkEyLURxTnZfbUluTW5lNUtIRjZVdFI?oc=5",
-      "source": "bdglobaltimes.com",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-26T12:34:43Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": []
       }
     },
     {
@@ -360,22 +412,6 @@
       }
     },
     {
-      "id": "b67c28a2",
-      "title": "Gold could make a stunning comeback next year: Here's what forecasts say",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObFU4VHZZWUVVOGdQZnM4TG9tQU9sTmRURmlZVldvU2ZUby1RaE4wWndCSlVqTmlEVWNQMmp3dXRWMGFMYjdJQUlkeUxMNkc5YjVwOFBUVFRRaTRJbEhDODhqZkh2Smtja05wTjdBcXgya2RHekQwbnlJZ0VBTlAtTFV1RlZIdEZnb185ZVpPeDZBZVlNdEM4a3RuSE5RSHRjeVBJNnlkWdIBrAFBVV95cUxOZlNCOWlQTzVpcmM2MDU2TkpGZWFWbmRCcS1wZkowaEJlY1VJdXpqdHpfVllLNDZIQWJJMThLMWpHYmljWldjZjZBaTZTOVBVcE9xTUJxdnZqdXlMbTJndmVrdGxtSlZnZTRaZUxoZDcxeFFvbmRfb1g1T1F5NFFCVFFRVGJIUE5QUTBELTQzdDV4MkRnWjJUM3RyMnFKNVU0NVEzczhhZmh5cG9P?oc=5",
-      "source": "Mathrubhumi English",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-26T07:39:59Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": []
-      }
-    },
-    {
       "id": "58c2008e",
       "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5",
@@ -394,54 +430,6 @@
       }
     },
     {
-      "id": "c0b05c6e",
-      "title": "Gold rate today (December 26, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQell1ZEh4YVAzZ25zZjZJYnZzTWdKTWQxdXZ6RVRjZEV4WVBval9yNlVCVTB1MUNSaHBDVFZxYXFPeGlqUlFnT3ZNNVdjNnlTQW5fTTNSZmx6QVRJdjQ1OXNEMVM3Ynloa2poeHBNY2hvQkdMdS10Vjk2U0toVExuWXVhSGR0WDBEUWJlRlVacERLTFVTMjNWUTUwMzlrMlFCV0dtR2prZl9nbERSeFhsSGsxSm9QTGZCbjFubTVEWTY0YVlMV1dsZlpMaW16OUt1d3NtWWpacmt2NzdLU21wblZaeUY2cS0zWEp1Y0lCMXpvUjVWYTl2WTRhbEJyb3RNV2pXTGpoaWFReE0xSi1WM1pFeWZuaWpWUXh1WThiZnpEX01BQk1GbVFuWlRFaUw2cjlDanRuc3RCQm5vOElNNXBR0gHHAkFVX3lxTE5LTDExMW0zQklTWlF3VlBqbUdlTUtoRHMwLTFEYk5LN3pfYlFuMHgzaWJqaVFCd3dkOEVjNWxpZ09TVEdHamt4OG40SWUzaUh2NnJJMkVzeW1SYnNvcFpZMnpEZkcxaWdrNmxSMDVLaDJUZmNPR0JYbFBDY3NwczUzV3lOM0xKS2hUajJNT2JtamlxZkd6NkFTZW84TmllVnNBMU5Qa3hZaWxYMVNtRURFZnpod01FOVFyYWRzZGhKMDY2WmFVd2RWN2d1Y0RSY0NqWF8xazlCSXROQjljQzQ4bDkzV1gyOVUxVDRud29xV0FpeWwwMC1lamdIUGVZa1VvcHNIckdGcW9xUnVXVEdUMnpFVG9FY055WkFHV205SlVTT0FIaVZHXzc4V2JyWjJVdjZVb0FhajlJVzNZTTlwNmVfbGEwTQ?oc=5",
-      "source": "The Economic Times",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-26T06:49:25Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": []
-      }
-    },
-    {
-      "id": "1dd22b72",
-      "title": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWnZ0N1l1U0I1dnBfX0Q5NWw1SnI0UWFKOVJSLTg0T3pwU29zU2hPUVRpdnpHZUxMdmJCTlJhaTh6SmF1ZkdlbnZRdHU1aDg3MlNnSmk3UG51eTVfeUZlVlhZeXhXaV8zQUZyUXBxRUw0OVU4QkRQa1BlVlNIaEZuSDNVUEV6RnZ4bVFDSjVfcUlWZy1raTN6TmNLU19VZDNiZk9tNTkyUnJyQnVScktFTF8xbEhSeDR6Q2tFQnc0cWFXaTZxY2VVM2NyRlR4VmFKbEs2WVFMSmdBRENRWHM3ajBCRmU0OGZfTnZNcVY2MU1IR0FXc3fSAfwBQVVfeXFMUEpTYmI0N05CT290azBfSUx2SENHbEg3NTRBRzZ2bVFGdWc1RE9Tdi16bHA2ZnFIUEFVcWY5RTNSU3Y2TVJQMHhHN1FHeGtKMy1hanJaQm9EMy1oMzN3OVJHbkY2a0JWaTVOZGo0RVpkSUtVcDFwMkprVmE3MklNR3l1d0FMdzRpNW5jWEczMXotb0RIYmphRmRIN0tjVXNHZS1DS2xRMUVHU3lueXRNVVBlNEwtOGxTTnBhODZRSFdWTFFYYTVoUVBPZDBsZ3BXVGx2RnJfaXp6TUNWeEFuNkFlMzdQeDg2Q3VxN1NhSHE2azlGZ3Z5aHN0Rkhk?oc=5",
-      "source": "The Indian Express",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-26T05:10:18Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": []
-      }
-    },
-    {
-      "id": "d550c460",
-      "title": "Fx reserves dip $1.2bn due to gold price fall",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1VCUVZ0UFp4UzNMc29mckRzbDlwQ1FuZ184OGkzcHBTUEhxb0NRM0tjSFFfUl82NkVyRG1LcktHMVZJY2NtczFCYUNyRm12VHpPWUUwMG52bExDQ2NTdFVLck5uMVk5TTZhXzFmS0ZJQndJajZ2S2ZaNXNCY21YbWJwMlV3bjlHZ3J2dEk5ZjlJLTJPYkhvMi12RnJlWlY4QVhYbV9iaDl1RHlNXzFDWXBYNHZoRm1pMzZvYk93bFFrLXNtakN4S3lR0gHPAUFVX3lxTE5fNXAwaE9wdzlMd0FwSDhqOHVxMnJJdzkxSzBXN2Q3NmhHU0tjZGY5QmJ5Q19haUlzNG5IeHFQTkxpZ0ZNcnJlYVRrREExTTRpbDNOdWpTYWhLS0w4SVBZQnNLYTFEQ1cwVERXRlFVcDVvVl9rYmdLcVVGOWV4RktHRlBPN3d4ZjhGWmpaOGJXRzBweTV4MVRrU2NHeUVkRnM2V3hzcmVXcnpucmlXb21NdzRCU2haSEI0bG92Z1J6SzNnbVpYOHE0ZmNHY091SQ?oc=5",
-      "source": "The Times of India",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-26T02:58:00Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": []
-      }
-    },
-    {
       "id": "3c8daf63",
       "title": "Gold vs. Silver: Which Precious Metal Will Outperform in 2027?",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWFZZGFCOWVWR3dzUi1SOUd4dk91akQ4ckM5VEVzVW45VVJpNXNVYW5KV3ptUU5sR2szVHVrYlRBaEc0dTdDMkhVbEFjWGFuRUFRZU41VHRmc0llMUV1UFdCTlo3QnFYeEtTVmc5S3Y1cUZRMEJlZWZKdGtGdVBmVWZDN25iYllrRVpvRFRaZXVkTkV2NEpTX3hYOE5PLWY5dXdmdXFnQ2JOa05kZVJR?oc=5",
@@ -449,22 +437,6 @@
       "feed_id": "google-news-gold",
       "feed_name": "Google News (gold)",
       "published_utc": "2026-12-26T01:48:00Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": []
-      }
-    },
-    {
-      "id": "a9810012",
-      "title": "What will influence gold prices the most in 2027? The biggest factor to watch",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGZQUEJYNTZwa0ZTQWxMbWZFSWh2dzJDcTBGWWFqMWNuSHNaYmVuYV93dmVTRDRNZkNsNWVJZmxYVnJFVDNBU1dNVVlPcUFMN0JGQVJPWENVeXpUSTE2SnJiaVlTZ3ljLVFRNnhhV1ZtUkpDYndkdHJkU2hsbkRTV2dQYkN2bUxEWkhhSUc4MUV0bHpXQVloRXMtdkVfT1J0S1JEOW5UNDIxTmtpVFUwZWlWbmhaZ3VjOGlWVFJzb29DUzZETng4TUoteS1UUDgtMHfSAdgBQVVfeXFMT29YVENZQjJRYS00WXprUHBXbTBZRi1pbDllWkNVYmNXdy1Ea05GbGhlZlBQM01ISTVvMEZJNktOVmg5cUViWWRKRmtsYzd6ZXJlNDV4TFBPM3g3dDdpRmdsZnlWanRENjZCaXVDM1NiWGt0OGt0VGU5Q1YzdTE4V1VBWDhORmlCMVN0ZHB1U25pWnRvMGtfVFdrdUE2WFJUQ3VQWGR2R1JiZl9xNjRvOUVONHp1MDVjWEtsMlMwdVEweGhsbWctVjRHbnZYR25wWXpNMmpETmNm?oc=5",
-      "source": "The Financial Express",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-26T01:37:00Z",
       "summary": "",
       "tone": "neutral",
       "tone_score": 0,
@@ -560,6 +532,40 @@
         "bearish": [
           "sell-off"
         ]
+      }
+    },
+    {
+      "id": "c41127a9",
+      "title": "Gold Price Forecast: Could Bearish Doji Signal a Gap-Down Opening?",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1RqRDQtYjhUU21QMlZaUEV4bnNqV0FOc3RmT0kyZU0yZ2xfMmJqVUpYZzVJLW5kNXpYeGk2cGM3YmlEcjRwQ2pmYkM5WTJSWVVWd2VMMkl3RXFYdFZOc05sTV9EN3gzY3lmZUZqdENRdXA1RXFydlUwVlhyZkQyRW04dmRRTEh5bmt3N1BKQWZvV1J2ZUpyWUNGd2ZxQ09maUY4UFdJbTc3eVZKZEs0?oc=5",
+      "source": "Investing.com",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-25T11:06:43Z",
+      "summary": "",
+      "tone": "bearish",
+      "tone_score": -1,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": [
+          "bearish"
+        ]
+      }
+    },
+    {
+      "id": "893ca799",
+      "title": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR29qWFVoTFJ1WUVLN0NHNVZreFBXYXBZZzNVcEdJZWNTbzg0RGE2SE43bXVocnNyRUd5Z29mN1VEaUcxdFdpLTUtMHRvdERzUnRYMlg3bXhyRU9EYzNuRXlTc3IxQ1Z1QV9mN3BhckpLMkZiLTVDTHJpbkZsblE2TmpYVjRfY252cGpxdWczRURmTm0tZlFIeFpwcWNTcDBSajMyNFFxV3lZMGwtc2lONnYyUWcxcXhVd1JRa01neHFDWUwxQ2xsUEVCWjdxLVFKNmlaaVlDX2tQRkNYWEEydlhBYWU0Yl9qdXZlVS11eHFHakxqd1hsR3RhRWxveDNuRG14TUV2U1NjZ1lGNlHSAZMCQVVfeXFMUEhweDVzckdNY1ROcFhPUi1mcU9vZS1XajJLZkNVODNLMTQ3Ujh4M3JaYkVOM1pha29JMnQ1Z1l3NEJaQ2xGaVdjTnZVZFJtXzl1eE5ZYVZZNmhpV0xmRlhaNWJRV1J1QnBlYXBMenpjUGRldmszSkoxdEZ5RS1tXzZGUUJfZmRodVNCbkZIVWFmVkZLUDQ4Q3ZwSDhzSlNwaXhLY2QzbUhldVlYSjhzMklPSEFJWjRHczNiT2RvYjlHSnRtUnpwZWhsemtCZU5naW1Qa3JRbk8tWGlaWno4N0gxd0hJMVJ4bnBkNHVuTDllX3ZXbGoyR2J2TE1vVDYzcEo5cDVOR1VGYzBSLUtRZ0c5Vms?oc=5",
+      "source": "Livemint",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-25T08:19:27Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
       }
     }
   ],
