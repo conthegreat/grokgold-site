@@ -2,25 +2,25 @@
   "ok": true,
   "symbol": "XAUUSD",
   "instrument_label": "Gold spot price, US dollars per troy ounce",
-  "price": 3554.15,
+  "price": 3542.93,
   "currency": "USD",
   "unit": "troy ounce",
   "source": "api.gold-api.com",
   "source_url": "https://api.gold-api.com/price/XAU",
   "fallback_used": null,
-  "provider_time_utc": "2026-12-29T17:33:54Z",
-  "fetched_utc": "2026-12-29T17:34:16Z",
-  "display": "3,554.15",
-  "change_24h_display": "+12.60 USD (+0.35%) in COMEX front-month futures (GC=F), not in the spot print",
+  "provider_time_utc": "2026-12-29T22:51:54Z",
+  "fetched_utc": "2026-12-29T22:51:54Z",
+  "display": "3,542.93",
+  "change_24h_display": "-50.80 USD (-1.41%) in COMEX front-month futures (GC=F), not in the spot print",
   "change_24h": {
     "spot": null,
     "chart_series": {
-      "from_utc": "2026-12-28T09:30:00Z",
-      "to_utc": "2026-12-29T09:29:00Z",
-      "from_price": 3613.9,
-      "to_price": 3626.5,
-      "amount": 12.6,
-      "percent": 0.35,
+      "from_utc": "2026-12-28T21:45:00Z",
+      "to_utc": "2026-12-29T21:59:58Z",
+      "from_price": 3607,
+      "to_price": 3556.2,
+      "amount": -50.8,
+      "percent": -1.41,
       "instrument": "GC=F",
       "label": "COMEX gold futures, front month (GC=F). Not the spot price. Used for the 15-minute chart because no keyless spot-history endpoint responded.",
       "basis": "comex_futures_gc_f"
@@ -37,10 +37,10 @@
     {
       "source": "Yahoo Finance GC=F 15-minute chart",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=15m&range=7d",
-      "status": 429,
-      "ok": false,
-      "error": "HTTP 429",
-      "points": 0
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "points": 476
     }
   ],
   "error": null
