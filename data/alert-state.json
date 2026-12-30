@@ -15,8 +15,12 @@
     "digest:2026-12-28": {
       "at": "2026-12-28T07:51:55Z",
       "message_id": 6
+    },
+    "pre60:USD|FOMC Meeting Minutes|2026-12-30T19:00:00Z": {
+      "at": "2026-12-30T18:28:33Z",
+      "message_id": 7
     }
   },
   "note": "Keys are written only after Telegram accepts a message. Dry-runs are not recorded.",
-  "updated_utc": "2026-12-28T07:51:55Z"
+  "updated_utc": "2026-12-30T18:28:33Z"
 }
