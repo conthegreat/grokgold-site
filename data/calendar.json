@@ -1,8 +1,8 @@
 {
-  "ok": false,
+  "ok": true,
   "source": "Forex Factory weekly JSON",
   "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-  "fetched_utc": "2027-01-01T09:28:26Z",
+  "fetched_utc": "2027-01-01T22:54:46Z",
   "feed_includes_actual": false,
   "actuals_note": "This fetch did not include an actual field. Post-release alerts wait until a non-empty actual is present. Forecast and previous are the calendar vendor's published figures, not Gold Radar estimates.",
   "filter": "USD high-impact and USD medium-impact events, plus any event whose title mentions gold, XAU, bullion or precious metals.",
@@ -12,9 +12,11 @@
     {
       "source": "Forex Factory weekly JSON",
       "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-      "status": 429,
-      "ok": false,
-      "error": "HTTP 429"
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "raw_events": 38,
+      "kept_events": 2
     }
   ],
   "events": [
@@ -52,8 +54,5 @@
       "included_because": "USD high or medium impact",
       "why_gold_watchers_follow": "Gold research often follows Federal Reserve policy events because rate expectations and the US dollar are widely discussed alongside XAUUSD. That link is not fixed from one release to the next. Nothing here is a view on what gold will do next."
     }
-  ],
-  "stale": true,
-  "last_attempt_utc": "2027-01-01T17:40:21Z",
-  "last_error": "The calendar feed did not respond. The previous file is kept when one exists."
+  ]
 }

@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "fetched_utc": "2027-01-01T17:40:21Z",
+  "fetched_utc": "2027-01-01T22:54:46Z",
   "tone_label": "Headline tone",
   "tone_disclaimer": "Keyword reading of the headline only. Not a forecast, not a rating, and not a view from Gold Radar.",
   "overall": {
     "label": "neutral",
     "bullish": 6,
-    "bearish": 2,
-    "neutral": 22,
-    "net_score": 0.133,
+    "bearish": 1,
+    "neutral": 23,
+    "net_score": 0.167,
     "method": "Distinct bullish keywords minus distinct bearish keywords in each headline. This is headline tone, not a forecast."
   },
   "feeds": [
@@ -18,7 +18,7 @@
       "url": "https://news.google.com/rss/search?q=gold+price+OR+XAUUSD&hl=en-GB&gl=GB&ceid=GB:en",
       "status": 200,
       "ok": true,
-      "items": 87,
+      "items": 84,
       "error": null,
       "parsed": 100
     },
@@ -62,6 +62,24 @@
   ],
   "items": [
     {
+      "id": "e6778ac0",
+      "title": "Gold Had a Terrible 2026. Can It Rebound in the New Year?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUy1NaTA5TE51MDhSNm9nb1RsRHlfQnRLaHRMQUxtQ2FTX0pFWUlDMXF0SmlYaGR6VXVFaHJwVW5uWlJCVlVWRzVmaHBoY3Zrbk5kaDdzSUk4UWdTeW82Ynl1VWdDYlV3c0h6N1FIcmJpUGo5eUlmaUFGRnA1dm5YUnNFTE9YNVhwTUxZUnZRUzFSX05iaHpvcHc0UVpMZnM?oc=5",
+      "source": "The Motley Fool",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2027-01-01T19:15:02Z",
+      "summary": "",
+      "tone": "bullish",
+      "tone_score": 1,
+      "tone_hits": {
+        "bullish": [
+          "rebound"
+        ],
+        "bearish": []
+      }
+    },
+    {
       "id": "46fa905f",
       "title": "Gold Price Forecast — XAU/USD Rebounds to $3,578, $3,779 Target Opens Above $3,663",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOElZUHE3V0t6WkZNOWxsNGUxMlNtQ2JGbU9hS2VSb1dhWTExZkpnNVRldzRycGx4Z1FNOVJFQW9sMVZYelY3RXp1RXViLVEwMGNGSENNcVhXN2lrZ0E2cHFwSUpXaHoyZXVIR21yYlI2YVQ1UlhtQ2xFSmtqVWs3YTdYSEV3R3VJNnRLQWI1OEVxcXVVQVk4SzhJcG54OFdXeTA5NjNjYVBRMWl4ZWc?oc=5",
@@ -76,22 +94,6 @@
         "bullish": [
           "rebounds"
         ],
-        "bearish": []
-      }
-    },
-    {
-      "id": "7052d018",
-      "title": "Gold's $7,000 Dream: Revisiting VRIC Predictions",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNbHM4Wk1ZRGtNV21sN3Fnc05SUHZUZGNrMnBwS01JS3dFa2dsMXJ4UUdiNm5NR2FKV0llNEFjTGpNTzdBRE1XN3JQN29TanZCdlZhZDNybXhrS1Rh?oc=5",
-      "source": "Investing News Network",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2027-01-01T16:41:15Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
         "bearish": []
       }
     },
@@ -128,22 +130,6 @@
       }
     },
     {
-      "id": "9ba0ca95",
-      "title": "Gold Rate Today in Kalahandi (01 Jan 2027)",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZWhMcFlvSkc3WnNQLUFrZk9EVjN0cDhqaXJnbzZGSnRjNDg1am5lU2p3cXlFcnRac1ZtZThtMmVxMG9TVF9zRi12MFFYSVFDMkE1WmpHbmZpWkFtaUtxUHJhUHpYRDE1SXRkMEtPRzhjbFk?oc=5",
-      "source": "Kotak Neo",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2027-01-01T15:28:16Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": []
-      }
-    },
-    {
       "id": "794ad9d2",
       "title": "Gold Rate Today in Greater Mumbai (01 Jan 2027)",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91WGI4YXppSGhINVBKa0Z5YTQ4TkdJbjZkR0NlVDFmRUp0clJQYU9DNkFDaU5Fclh4SjY2cTNyelpvcW80TExyeVZMM2RuVFprR2tiTVNJZXZ1YURaNTVHWFp1SnNjN00wOGU2bzB2Vi1pYlhVVUdmeDFn?oc=5",
@@ -167,6 +153,38 @@
       "feed_id": "google-news-gold",
       "feed_name": "Google News (gold)",
       "published_utc": "2027-01-01T15:02:05Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
+      }
+    },
+    {
+      "id": "4b824e92",
+      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWktDZktvUHozWTY5S1VFeXFjZmZNRWdLT0paMnRCNjdubkdoUEdCS2pielp5dm9GZGd4M2I2ZHE1eFlDRGM5NVpSNkZlczFpTVY1RFo1dVBOSGVlVGM3eDhvU29WZjhvbEhDODN5UVZUVkJKRElqRENwZ3J6am9OcTItSUJJdmRCazRTSTRJWDhtV05nNnFadU0xcUhTOGRUWFdn?oc=5",
+      "source": "CNBC",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2027-01-01T14:12:09Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
+      }
+    },
+    {
+      "id": "7052d018",
+      "title": "Gold's $7,000 Dream: Revisiting VRIC Predictions",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNbHM4Wk1ZRGtNV21sN3Fnc05SUHZUZGNrMnBwS01JS3dFa2dsMXJ4UUdiNm5NR2FKV0llNEFjTGpNTzdBRE1XN3JQN29TanZCdlZhZDNybXhrS1Rh?oc=5",
+      "source": "Investing News Network",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2027-01-01T14:00:00Z",
       "summary": "",
       "tone": "neutral",
       "tone_score": 0,
@@ -224,13 +242,13 @@
       }
     },
     {
-      "id": "f2d2c5f6",
-      "title": "'Mysterious' Crypto Whale Scoops Up $4 Million in Tokenized Gold—Betting on a 2027 Bullion Comeback?",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeXV0YlBKYVhDLV9hMDBHczVscVR2LWI0OWpPbmd0Q3VMdnJRQUtZRVBkeW1TenZEZ3dCNVZodkFSdDh6Q19zX0wtZEQ5bEtzenlhR2lhOWZHaW9zUlVuT3V5VVFxTGdMcm5RTHV5a0lEVHVxclVYd3I3ellsQUl4Uk1ZLW1ZRTctVlRQaExlRHhIZkhYcGNhWTM1aVJHUQ?oc=5",
-      "source": "Yahoo Finance",
+      "id": "ec6509d6",
+      "title": "Gold price dip spurs buying in India and China",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
+      "source": "Mining.com",
       "feed_id": "google-news-gold",
       "feed_name": "Google News (gold)",
-      "published_utc": "2027-01-01T10:45:04Z",
+      "published_utc": "2027-01-01T10:30:27Z",
       "summary": "",
       "tone": "neutral",
       "tone_score": 0,
@@ -265,22 +283,6 @@
       "feed_id": "google-news-gold",
       "feed_name": "Google News (gold)",
       "published_utc": "2027-01-01T10:02:48Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": []
-      }
-    },
-    {
-      "id": "ec6509d6",
-      "title": "Gold price dip spurs buying in India and China",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
-      "source": "Mining.com",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2027-01-01T09:25:04Z",
       "summary": "",
       "tone": "neutral",
       "tone_score": 0,
@@ -356,22 +358,6 @@
       }
     },
     {
-      "id": "61bdd001",
-      "title": "Gold rate today (January 1, 2027): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Go",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPZXNYR29ZVUp3Vk1qTTFnMFFFbkNLdUFNaUhieWd2ZlpvYUduNzNHN3ZhaWpONWpwRGxIRm5UZnFnTGEwQXNxMHl0bzFoMkRKSTZ0VTBkODV5YUF0RzhjdWxTd3VZSVd1NmNnTlNqRG5CZnRpdkIzaUctek1QZlNKczBTTlpWX0pBNHhsZXl0RUZhUXJRRTVjbHdtRVNIUzNXSkd1QTBGdE5yWGlhUk5KVFNDUndjZ2ZFcGhNbzF2OTRZQUhSeGM0a0ZEbElqWFpfT1dSRzRfOXp5MUFtcEdwbVFJaXNHNDE2NTF5a2ZDRWpDVklVSTBEQ0JObTJ2eDRpRHQxeWhSeG4xRGU0eGhhdXhQTm5VblJ6OXpSekhxRG9OQ3h2T29hcWxVSkhna0FfMFpzVmxLZDJieG5rOG9N0gHEAkFVX3lxTE1aUTBkOWVpaU05VnhMNlVwalBhQ2JnbnhWalZEZjVCWklKNTQ2aDdsSWR4eV85d0kxRmhGdGR2QkxFeXlJekx2Z19ObWhtRVpBczgyeHFqa1BETExZZDZ5azcwemlxSTQtb2EwOUw5S1g2VEhqblFQbERmcW5RN0R3Z3M3T1I4MjJqZTRTSVJkRDlpV3N5YlZfU0FJcF9iRWZJNkVlQXJfekpiRkg0a1UxU1NsNXExRlpZay1GY2tuMFZBa05lYjU1cGhwRUgzRlJDVUpiWFFldFhvTGpBUzdtTTV2U2pOOEVWbjhCMnpwRHVpWlVXd0p0bXBOSTNNZ0laQWdBTTd0SzRKQkp0OGl5bmg3Ymhtc2FiUlAtLVNNYTJreUNZVEg2dlRBUFVqblVaTFl3LV9UaVJEdS1WN3VBb3VrVQ?oc=5",
-      "source": "The Economic Times",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2027-01-01T04:44:04Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": []
-      }
-    },
-    {
       "id": "af583885",
       "title": "Gold News: Gold Rally Defies Stronger Dollar as 10-Year Yield Tops 5.2%",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWdYdUdpeVJDNWowWDZSeHBLLTFyRVhSN2x5N2dPZGtUbmJscldzcExqT3J1Q1dMaGxPdDIxdFRHb25zS2FLYll3M3ZoWlBVSXRrZ1dhLWEyWWZFZG0wcVJ6Y2RvZWdkSG9wYXdMeWgxUlc3RDdkY3hOcVlLWWt3QVFvbnMxU0VldmdHZFhpelg4WF9mMlB4U0VLdkNiZU53dml3YmZOVEJlb3Y5clRNSDlPMUd3eHp1LUh5OQ?oc=5",
@@ -442,24 +428,6 @@
       }
     },
     {
-      "id": "77890b78",
-      "title": "Gold Prices Plunge, but Deutsche Bank Still Forecasts $4,500 an Ounce by End-2027",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03bjRJRTBHdUNURzBwX0stcGxtQUNTNlAxeW1FT3lTUGhTXzJXZTFSOEZtdDFodDNLYnhTV3M5ejBXa0xzVFVKLUhQa3NmUHZZTFpheGo3QlhVUURaaG5xZkZPNzE4X2tjRXdHYVg1YnlIQzVEWmc?oc=5",
-      "source": "BigGo Finance",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-31T22:55:00Z",
-      "summary": "",
-      "tone": "bearish",
-      "tone_score": -1,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": [
-          "plunge"
-        ]
-      }
-    },
-    {
       "id": "3d52ca3d",
       "title": "Gold prices see worst year since 2013, with spot prices down 36% from record high",
       "url": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
@@ -478,22 +446,6 @@
       }
     },
     {
-      "id": "d30ca8f9",
-      "title": "Gold price in 2027: Structural tailwinds meet monetary headwinds",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aX1JmT2I5M0hVSGxTc1AxcHVMZEpnc2ViWnBHX3Z6ZEpUdlR6RkYtSWk3STVpVXlxOGlLdXlwc045VzgzanNQU29TWXRfMThmcUFwYWNTOTRIc3ZjdEpJZQ?oc=5",
-      "source": "Mining.com.au",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-31T21:11:08Z",
-      "summary": "",
-      "tone": "neutral",
-      "tone_score": 0,
-      "tone_hits": {
-        "bullish": [],
-        "bearish": []
-      }
-    },
-    {
       "id": "ce454214",
       "title": "Gold Price Today on December 31, 2026",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVTJ6NFVaUUY4QmRqOWVFMWI1SnpiNTRnX2lpcmh4UzA5WmdMaDNYRDh0VUNISTM2cmlZYTlBbGEwbzkzbDJ5Sk10dlpPMTZOTk8xRW9oV0gxT1pyeWtSQWxBMTh1U0Itc2FfY2FGTzVDUXpFY3lESF9ENjRRM21NdW9TZmxNaF9MT2ZKUUM5RTRldzZiZFRUbFVuVnh1YVpSbmJn?oc=5",
@@ -506,24 +458,6 @@
       "tone_score": 0,
       "tone_hits": {
         "bullish": [],
-        "bearish": []
-      }
-    },
-    {
-      "id": "7c4d2410",
-      "title": "Gold's December Low: Can it Rebound from US$3,541.89?",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MMmthN3dwSjE1aWhQZ0lTSU1uVDc1TFdDLW94ZXJNbUVPWnd5anMySUZuUGJrSjdvalpJN3Jqb3daZ0FsZjIzckVQZ3F3Mkp3ZGNRQlJpdEdDdFczMHE3SmstYUo?oc=5",
-      "source": "Investing News Network",
-      "feed_id": "google-news-gold",
-      "feed_name": "Google News (gold)",
-      "published_utc": "2026-12-31T20:42:00Z",
-      "summary": "",
-      "tone": "bullish",
-      "tone_score": 1,
-      "tone_hits": {
-        "bullish": [
-          "rebound"
-        ],
         "bearish": []
       }
     },
@@ -546,6 +480,22 @@
       }
     },
     {
+      "id": "1b4b2b68",
+      "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 31, 2026",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0NWZmdWMHB6ME5memUyM0dURjRsa0otWm1Ga0lGX0Ixa3l0c3VoRkw0QW0xcFg2TkRPVlVVUnU5RlRNN3RjREVfMEdCUU91Mkl5QTF5aVFzdjdVM0FfT0N5VlpXejhRU1g0MENLbnk3VFV3TTJhTF9HMm1BY2pvY25FclZUNTRoLUZvQ1BVUmc1M0YtbzBDYg?oc=5",
+      "source": "Mitrade",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-31T20:01:46Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
+      }
+    },
+    {
       "id": "e6f02466",
       "title": "Gold Price Forecast — XAU/USD ($3,552) $3,669 Upside Target on Iran Strike Risk and 2.90% Real Yields",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2xERTRFd0FZQkFCbDZlRXNuUE1CTkZVZXlVaDFtNTJOeEpwNjN2SFVCVU0walpPcFBPZVNJR1pzM1BmcnI2THhaWUtJd09MZVFkVllUZXc1bHRRbWxLZS1ueGpRWHJmNDRkUFB0dExhbHV0MG5EczY3RExqQmhqR3l5V3VNUkNGWDZSTFQ5T1dwNGNIZlhFaEVNQ1ZzcWJhLVpvSXVnd1o?oc=5",
@@ -553,6 +503,54 @@
       "feed_id": "google-news-gold",
       "feed_name": "Google News (gold)",
       "published_utc": "2026-12-31T18:23:57Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
+      }
+    },
+    {
+      "id": "e2494a0f",
+      "title": "10 XAUT to DKK: Convert Tether Gold (XAUT) to Danish Kroner (DKK)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CS25FejRxQ05UMlNxeU40emVfNVA4MW1QWjN3RE4tWENvcjJLVFZzc2hNVE51WW5uOHpYdEc4Zm1QM3pOZ3phcUx1QjFvQkpyejU2dGhCMzVnTkpiY05OS1ZXWGFIVEhRV1hz?oc=5",
+      "source": "Revolut",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-31T17:54:47Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
+      }
+    },
+    {
+      "id": "7f959e00",
+      "title": "5 XAUT to DKK: Convert Tether Gold (XAUT) to Danish Kroner (DKK)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xX2RyUWkxRXBrZWZ5OUxLMllDRjBwNXRTRjU5MmlrMnI1OUtnRU42d1hBZVlDbDlpNGhvRlZRNGRETHR6SU1CYWxfNUE1d3FuSHBuZ1g3MklqNWE2bTEzU25CSzVCX3Y5MFE?oc=5",
+      "source": "Revolut",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-31T17:54:42Z",
+      "summary": "",
+      "tone": "neutral",
+      "tone_score": 0,
+      "tone_hits": {
+        "bullish": [],
+        "bearish": []
+      }
+    },
+    {
+      "id": "40f3e43a",
+      "title": "500 XAUT to DKK: Convert Tether Gold (XAUT) to Danish Kroner (DKK)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qaW54bXNfd1NFM2g1cTdoTTNyV1hjV0ZveGdQbExJdy1KVDlZaWg4T1NadkZDbUstY09pVFJHZmJZYkFKN0wwUDJzT3NtSWRJanlRd2JZNnJJeDYyQzdTbUxzMVh2Y0pfSWdIZw?oc=5",
+      "source": "Revolut",
+      "feed_id": "google-news-gold",
+      "feed_name": "Google News (gold)",
+      "published_utc": "2026-12-31T17:54:32Z",
       "summary": "",
       "tone": "neutral",
       "tone_score": 0,
